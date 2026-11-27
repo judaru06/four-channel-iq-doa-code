@@ -1,8 +1,8 @@
 # MDPI Data: reproducible scientific code
-Prepared distribution, not published. No code license has been assigned. Obtain authorization and select a license before public release.
+Public repository containing the scientific Python code supporting the associated MDPI *Data* dataset descriptor. No software license has been assigned to this repository; do not assume permission for reuse or redistribution beyond what applicable law permits.
 
 ## Inputs
-Use only the final waveform release associated with [dataset DOI 10.17632/xsr5g87hnj.1](https://doi.org/10.17632/xsr5g87hnj.1). Confirm public access and payload identity before publication. IQ files are not bundled.
+Use only the final waveform release associated with [dataset DOI 10.17632/xsr5g87hnj.1](https://doi.org/10.17632/xsr5g87hnj.1). Verify the downloaded dataset against the final inventory before processing. IQ files are not bundled.
 Coprime: 364 acquisitions / 1456 IQ / 17 angles; Nested: 339 / 1356 / 16; ULA: 247 / 988 / 27.
 Each acquisition contains ch0–ch3, each with 256000 complex64 samples at 1.024 MS/s.
 Place the three DOA_data_*/IQ_samps directories in an external DATA directory. Start with the final inventory auditor and stop on any failure. It does not remove files.
@@ -18,7 +18,7 @@ Activate that environment using your operating system's activation command, then
 python -m pip install -r requirements.txt
 python -m unittest discover -s tests -v
 ~~~
-The validated source distribution passed a clean Python 3.12 installation and six basic tests. This staging copy retains the same scientific scripts and tests. No library is loaded from internal audit folders.
+The validated source distribution passed a clean Python 3.12 installation and six basic tests. The public distribution contains those scientific scripts and tests; no library is loaded from internal audit folders.
 
 ## Workflow and numerical conventions
 See examples/commands.md for commands with explicit input roots.
@@ -53,10 +53,12 @@ Some runtime provenance reports record user-supplied absolute paths; sanitize th
 No physical phase-correction coefficients or S parameters are inferred.
 
 
-## Exact published assignments and citation draft
-Use splits/final_assignments.csv for the exact published acquisition partitions; see splits/README.md. Do not regenerate random assignments when exact reproduction is intended.
-CITATION.cff is a draft. Article authors are verified from the manuscript, but software authorship remains unconfirmed; no software DOI, license or publication date is assigned.
+## Exact acquisition assignments and citation
+Use splits/final_assignments.csv for the exact acquisition partitions used in the reported experiments; see splits/README.md. Do not regenerate random assignments when exact reproduction is intended.
+The repository includes a `CITATION.cff` file for software citation. Verify that GitHub’s “Cite this repository” entry displays the intended software authors. The dataset DOI above is not a software DOI; no DOI has been assigned to this code.
 
 ## Repository and publication status
-Target repository: https://github.com/judaru06/four-channel-iq-doa-code
-The code is staged only. See examples/publish_git.md for commands to run after approval. Confirm software author names, order and contribution credit before completing root-level authors in CITATION.cff; manuscript author names alone do not establish software authorship. ORCIDs are optional and must be supplied or verified. No software DOI or license is assigned.
+Public repository: https://github.com/judaru06/four-channel-iq-doa-code
+The source code and documentation are publicly available. The raw IQ waveforms are distributed separately through the dataset DOI listed above; fitted models and original acquisition-control software are not included. The `examples/publish_git.md` document records repository publication commands and is not needed to execute the scientific workflow.
+
+**License status:** No software license is assigned. Public visibility alone does not constitute a software license. The repository owner should add an appropriate license only after confirming the right to grant its permissions.
