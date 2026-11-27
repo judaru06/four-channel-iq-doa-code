@@ -1,5 +1,5 @@
 # MDPI Data: reproducible scientific code
-Public repository containing the scientific Python code supporting the associated MDPI *Data* dataset descriptor. No software license has been assigned to this repository; do not assume permission for reuse or redistribution beyond what applicable law permits.
+Public repository containing the scientific Python code supporting the associated MDPI *Data* dataset descriptor.
 
 ## Inputs
 Use only the final waveform release associated with [dataset DOI 10.17632/xsr5g87hnj.1](https://doi.org/10.17632/xsr5g87hnj.1). Verify the downloaded dataset against the final inventory before processing. IQ files are not bundled.
