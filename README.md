@@ -60,3 +60,5 @@ The repository includes a `CITATION.cff` file for software citation. Verify that
 ## Repository and publication status
 Public repository: https://github.com/judaru06/four-channel-iq-doa-code
 The source code and documentation are publicly available. The raw IQ waveforms are distributed separately through the dataset DOI listed above; fitted models and original acquisition-control software are not included. The `examples/publish_git.md` document records repository publication commands and is not needed to execute the scientific workflow.
+
+License status: No software license is assigned. Public visibility alone does not constitute a software license.
