@@ -1,0 +1,29 @@
+
+cff-version: 1.2.0
+
+message: "If you use this software, please cite this repository."
+
+type: software
+
+title: "Scientific Code Supporting A Synchronized Four-Channel IQ Waveform Dataset Acquired with ULA, Nested, and Coprime Antenna Arrays"
+
+authors:
+  - family-names: "Ossa Molina"
+    given-names: "Oscar David"
+
+  - family-names: "Rojas Usuga"
+    given-names: "Juan David"
+
+  - family-names: "López Giraldo"
+    given-names: "Francisco Eugenio"
+
+repository-code: "https://github.com/judaru06/four-channel-iq-doa-code"
+
+abstract: >-
+  Python code supporting the processing and technical
+  validation of synchronized four-channel IQ waveforms
+  acquired with uniform linear (ULA), nested, and coprime
+  antenna arrays. The repository includes covariance
+  matrix generation, acquisition-grouped dataset
+  partitioning, Random Forest regression, MUSIC-based
+  evaluation, and signal-quality analysis.
