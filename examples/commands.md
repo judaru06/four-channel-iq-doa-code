@@ -12,14 +12,18 @@ python src/4_train_rf_regression.py --root DATA --splits-root splits --output-ro
 python src/5_evaluate_rf_regression.py --root DATA --results-root outputs/rf_regression --output-dir outputs/evaluation
 python src/6_plot_rfreg_music_60_120.py --root DATA --splits-root DATA/splits --rf-root DATA/outputs/rf_regression --output-dir DATA/outputs/music
 python src/7_plot_rfreg_music_three_angles.py --root DATA --splits-root DATA/splits --rf-root DATA/outputs/rf_regression --output-dir DATA/outputs/music_three
-python src/quality_iq.py --root DATA --inventory DATA/audit/file_inventory.csv --out DATA/outputs/quality
-python src/quality_spectral.py --data-root DATA --inventory DATA/audit/file_inventory.csv --output-dir DATA/outputs/spectral
+python src/dataset_quality.py --data-root DATA --output-dir DATA/outputs/quality_revised
+# Historical diagnostics only; these do not reproduce revised Table 3:
+# python src/quality_iq.py --root DATA --inventory DATA/audit/file_inventory.csv --out DATA/outputs/quality_historical
+# python src/quality_spectral.py --data-root DATA --inventory DATA/audit/file_inventory.csv --output-dir DATA/outputs/spectral_historical
 ~~~
 The covariance, split, RF and evaluator scripts resolve their relative directory arguments against DATA. MUSIC and quality explicit paths above are relative to the current working directory.
-Inventory-only spectral check: append --check-only. Full spectral processing writes metrics_iq.csv, windows_noise.csv, iq_integrity.csv, median_metrics.csv and snr_summary.csv.
+Historical spectral script only — inventory check: append --check-only. Full spectral processing writes metrics_iq.csv, windows_noise.csv, iq_integrity.csv, median_metrics.csv and snr_summary.csv.
 Basic tests only (small synthetic inputs, no RF fitting):
 ~~~text
 python -m unittest discover -s tests -v
 ~~~
 Full pipeline commands were not executed during packaging.
 
+
+The revised quality entry point accepts paths relative to the current working directory and resolves its preserved source relative to its own file. Run the inventory audit first. Choose an output directory that does not exist. Its report and plots use the unchanged operator implementation. Generated descriptors can include user-supplied paths; review them before sharing. `--help` does not read any IQ files.

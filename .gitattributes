@@ -1,0 +1,3 @@
+# Preserve verified source/result bytes across Git checkouts.
+provenance/dataset_quality_original.py -text
+reference_results/quality/*.csv -text whitespace=cr-at-eol
