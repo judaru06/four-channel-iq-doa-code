@@ -1,0 +1,6 @@
+{
+  "provenance/dataset_quality_original.py": "e459e5b52fe68108b64d54801acb4e6d90132bdc932248dc0b0b8df7e1fa49c4",
+  "reference_results/quality/metricas_calidad_oscar_3800.csv": "b5e405d893191e0ca49978cba965fee1f090399c6d32526f3f5d8869c84a0256",
+  "reference_results/quality/sensibilidad_snr_actualizada.csv": "c6abd2092072eb81e437e3d5c132dba8a2f4bc2f9913e827c8b05a381cc0e429",
+  "reference_results/quality/tabla3_verificada.csv": "a8f3b09647171bdec93cf2f2be713e348415335c1c776cbbe2db867cdf100ee3"
+}
